@@ -14,3 +14,15 @@ void main() {
     age = 21;               // বাক্সের মান বদলানো
     IO.println(age);
 }
+
+//or
+
+void main()
+{
+    double num1 = 5.4;
+    int num2 = 6;
+    IO.println("sum = " + (num1 + num2));
+    IO.println("minus = " + (num1 - num2));
+    IO.println("mul = " + (num1 * num2));
+    IO.println("div = " + (num1 / num2));
+}
