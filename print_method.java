@@ -11,3 +11,10 @@ public class Main {
 	system.out.print(“ Hello world”);
 	}
 }
+
+//After JDK25
+void main()
+{
+    String name = IO.readln("whats your name?\n");   //asking name like scanf
+    IO.println("Hello " + name);                     // printing hello name
+}
