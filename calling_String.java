@@ -1,5 +1,3 @@
-import java.util.Scanner;
-
 public class day_3 {
     public static void main(String[] args) {
         String s1 ="md. sad maun sami";
