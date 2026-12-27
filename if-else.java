@@ -1,3 +1,4 @@
+// Only for JDK25 version. Not prefered to use this system
 void main()
 {
     String  pass = IO.readln("password :- ");
