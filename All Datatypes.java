@@ -1,3 +1,4 @@
+//prefered not to use this method. use public class Main() method.
 void main() {
     String name = "Rahim";
     int age = 20;

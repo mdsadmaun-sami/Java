@@ -1,3 +1,4 @@
+//prefered to use this method.
 public class Join
 {
     public static void main(String[] args)
@@ -11,6 +12,7 @@ public class Join
 }
 
 //after JDK25
+//prefered not to use this method. but the logic can be used
 void main() {
     int a = 10;
     int b = 3;
