@@ -7,8 +7,10 @@ public class day_10 {
         int width = scanner.nextInt();
         int height = scanner.nextInt();
 
-        for (int i = 0; i < height; i++) {
-            for (int j = 0; j < width; j++) {
+        for (int i = 0; i < height; i++) 
+        {
+            for (int j = 0; j < width; j++) 
+            {
                 System.out.print("*");
             }
             System.out.println();
